@@ -1,0 +1,7 @@
+Income,Employement,CreditScore,ExistingLoan,LoanApproved
+High,Permenent,Good,No,Yes
+High,Permenent,Good,Yes,Yes
+Low ,Temporary,Poor,No,No
+Medium,Permenent,Good,No,Yes
+High,Permenent,Good,No,Yes
+Medium,Permenent,Poor,No,No

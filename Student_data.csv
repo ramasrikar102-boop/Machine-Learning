@@ -1,0 +1,6 @@
+attendance,assignments,noofhrsstudied,status
+high,yes,high,pass
+medium,no,low,fail
+high,yes,low,pass
+low,yes,high,fail
+high,no,high,pass
